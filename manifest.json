@@ -1,1 +1,110 @@
-{"version": 1, "rev": null, "aspect": 2.2, "bg": {}, "sp": {}, "an": {}}
+{
+ "version": 1,
+ "rev": "8e9ba9304f5be966c28c515f9235af0988a09972",
+ "aspect": 2.2,
+ "bg": {
+  "dia_maduro": "w/bg/dia_maduro.jpg",
+  "amanecer_maduro": "w/bg/amanecer_maduro.jpg",
+  "lluvia_maduro": "w/bg/lluvia_maduro.jpg",
+  "atardecer_maduro": "w/bg/atardecer_maduro.jpg",
+  "noche_maduro": "w/bg/noche_maduro.jpg"
+ },
+ "sp": {
+  "rana_dia_1": {
+   "f": "w/sp/rana_dia_1.png",
+   "w": 133,
+   "hpx": 120,
+   "h": 15
+  },
+  "rana_dia_2": {
+   "f": "w/sp/rana_dia_2.png",
+   "w": 203,
+   "hpx": 120,
+   "h": 15
+  },
+  "rana_noche_1": {
+   "f": "w/sp/rana_noche_1.png",
+   "w": 163,
+   "hpx": 120,
+   "h": 15
+  },
+  "caracol_dia_1": {
+   "f": "w/sp/caracol_dia_1.png",
+   "w": 244,
+   "hpx": 120,
+   "h": 10
+  },
+  "caracol_noche_1": {
+   "f": "w/sp/caracol_noche_1.png",
+   "w": 294,
+   "hpx": 120,
+   "h": 10
+  },
+  "mariquita_dia_1": {
+   "f": "w/sp/mariquita_dia_1.png",
+   "w": 77,
+   "hpx": 72,
+   "h": 6
+  }
+ },
+ "an": {
+  "rana": [
+   [
+    0.2,
+    0.69
+   ],
+   [
+    0.4,
+    0.61
+   ],
+   [
+    0.8,
+    0.79
+   ],
+   [
+    0.86,
+    0.31
+   ]
+  ],
+  "caracol": [
+   [
+    0.31,
+    0.505,
+    0.42,
+    0.46
+   ],
+   [
+    0.13,
+    0.68,
+    0.25,
+    0.67
+   ]
+  ],
+  "mariquita": [
+   [
+    0.32,
+    0.27
+   ],
+   [
+    0.355,
+    0.17
+   ],
+   [
+    0.64,
+    0.93
+   ]
+  ],
+  "poza": [
+   0.69,
+   0.7,
+   0.14,
+   0.07
+  ],
+  "luciernagas": [
+   0.05,
+   0.15,
+   0.95,
+   0.85
+  ]
+ }
+}
