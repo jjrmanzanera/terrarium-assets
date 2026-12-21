@@ -1,5 +1,3 @@
-# Kingdom: codigo fuente
+# Kingdom 1.1: solares alternativos, variante d, capas (0, 1, 2, 3, 4)
 
-Arte: gcc -O3 -ffast-math -fopenmp -shared -fPIC rend.c -o rend.so -lm ; python3 gen.py
-Widget: python3 make.py une y compacta los .js en widget.js
-Los commits anteriores de esta rama contienen las imagenes que usa el widget: no borrar la rama.
+Arte original del widget Kingdom. El widget apunta al commit exacto: no borrar esta rama.
