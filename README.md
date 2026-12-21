@@ -1,3 +1,3 @@
-# Kingdom 1.1: solares alternativos, variante d, capas (5, 6)
+# Kingdom 1.1: solares alternativos, variante n, capas (0, 1, 2, 3, 4)
 
 Arte original del widget Kingdom. El widget apunta al commit exacto: no borrar esta rama.
